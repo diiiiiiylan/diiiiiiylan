@@ -6,6 +6,13 @@ I turn ambitious ideas into focused products that are simple to use, reliable in
 
 我是一名仍在持续学习和交付作品的学生，也是一名 AI 产品构建者。我专注于把复杂工作流做成真正可用的 Agent 系统、桌面工具和自动化产品。
 
+## Featured builds · 代表作品
+
+| Project | What it delivers |
+| --- | --- |
+| [cxq](https://github.com/diiiiiiylan/cxq) | Local Chinese feature search for coding agents, written in Rust with no persistent index. 轻量中文代码导航。 |
+| [liquid-glass-web](https://github.com/diiiiiiylan/liquid-glass-web) | iOS 26-style Liquid Glass components for React, with real edge refraction and tuned springs. 网页版液态玻璃组件。 |
+
 ## What I build · 我在做什么
 
 - **AI agents and skills** — task routing, project coordination, context continuity, and evidence-driven completion.
