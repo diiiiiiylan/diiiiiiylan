@@ -6,14 +6,6 @@ I turn ambitious ideas into focused products that are simple to use, reliable in
 
 我是一名仍在持续学习和交付作品的学生，也是一名 AI 产品构建者。我专注于把复杂工作流做成真正可用的 Agent 系统、桌面工具和自动化产品。
 
-## Featured builds · 代表作品
-
-| Project | What it delivers |
-| --- | --- |
-| [project-autopilot](https://github.com/diiiiiiylan/project-autopilot) | Gives complex Codex projects a project lead, bounded coordination, durable context, permission gates, and acceptance evidence. |
-| [task-effort-router](https://github.com/diiiiiiylan/task-effort-router) | Keeps small tasks light and gives large tasks the planning, reasoning, goals, and verification they actually need. |
-| [SparkKeeper](https://github.com/diiiiiiylan/SparkKeeper) | A Windows GUI for calibrated, scheduled Douyin and WeChat streak automation with local statistics. |
-
 ## What I build · 我在做什么
 
 - **AI agents and skills** — task routing, project coordination, context continuity, and evidence-driven completion.
@@ -34,7 +26,6 @@ I turn ambitious ideas into focused products that are simple to use, reliable in
 
 ## Connect · 联系
 
-- Portfolio: [Dylan Cai](https://diiiiiiylan.github.io/dylan-cai-homepage-page/)
 - Project questions and collaboration: open an Issue in the relevant repository.
 
 If one of these projects solves a problem you care about, try it, star it, or tell me where it falls short. Useful feedback shapes what I build next.
